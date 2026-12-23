@@ -1,0 +1,23 @@
+Student image assignment
+
+P01_Grayscale_Statistics/01_cat.png | source sample: skimage.data.cat | https://scikit-image.org/docs/stable/api/skimage.data.html
+P01_Grayscale_Statistics/02_rocket.png | source sample: skimage.data.rocket | https://scikit-image.org/docs/stable/api/skimage.data.html
+P01_Grayscale_Statistics/03_page.png | source sample: skimage.data.page | https://scikit-image.org/docs/stable/api/skimage.data.html
+P02_RGB_Colour_Segmentation/01_colorwheel.png | source sample: skimage.data.colorwheel | https://scikit-image.org/docs/stable/api/skimage.data.html
+P02_RGB_Colour_Segmentation/02_hubble_deep_field.png | source sample: skimage.data.hubble_deep_field | https://scikit-image.org/docs/stable/api/skimage.data.html
+P02_RGB_Colour_Segmentation/03_flowers_proxy_colorwheel.png | source sample: skimage.data.flowers_proxy_colorwheel | https://scikit-image.org/docs/stable/api/skimage.data.html
+P03_Thresholding_Documents/01_text_original.png | source sample: skimage.data.text (derived variant: original) | https://scikit-image.org/docs/stable/api/skimage.data.html
+P03_Thresholding_Documents/02_text_low_contrast_faded.png | source sample: skimage.data.text (derived variant: low_contrast_faded) | https://scikit-image.org/docs/stable/api/skimage.data.html
+P03_Thresholding_Documents/03_text_uneven_illumination.png | source sample: skimage.data.text (derived variant: uneven_illumination) | https://scikit-image.org/docs/stable/api/skimage.data.html
+P04_Geometric_Transformations/01_astronaut.png | source sample: skimage.data.astronaut | https://scikit-image.org/docs/stable/api/skimage.data.html
+P04_Geometric_Transformations/02_chelsea.png | source sample: skimage.data.chelsea | https://scikit-image.org/docs/stable/api/skimage.data.html
+P04_Geometric_Transformations/03_coins.png | source sample: skimage.data.coins | https://scikit-image.org/docs/stable/api/skimage.data.html
+P05_Fourier_Spectrum/01_coins.png | source sample: skimage.data.coins | https://scikit-image.org/docs/stable/api/skimage.data.html
+P05_Fourier_Spectrum/02_moon.png | source sample: skimage.data.moon | https://scikit-image.org/docs/stable/api/skimage.data.html
+P05_Fourier_Spectrum/03_grass.png | source sample: skimage.data.grass | https://scikit-image.org/docs/stable/api/skimage.data.html
+P06_Inverse_Fourier_Reconstruction/01_coins.png | source sample: skimage.data.coins | https://scikit-image.org/docs/stable/api/skimage.data.html
+P06_Inverse_Fourier_Reconstruction/02_page.png | source sample: skimage.data.page | https://scikit-image.org/docs/stable/api/skimage.data.html
+P06_Inverse_Fourier_Reconstruction/03_brick.png | source sample: skimage.data.brick | https://scikit-image.org/docs/stable/api/skimage.data.html
+P07_Frequency_Domain_Filtering/01_brick.png | source sample: skimage.data.brick | https://scikit-image.org/docs/stable/api/skimage.data.html
+P07_Frequency_Domain_Filtering/02_astronaut.png | source sample: skimage.data.astronaut | https://scikit-image.org/docs/stable/api/skimage.data.html
+P07_Frequency_Domain_Filtering/03_moon.png | source sample: skimage.data.moon | https://scikit-image.org/docs/stable/api/skimage.data.html
